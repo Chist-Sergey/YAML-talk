@@ -1,9 +1,9 @@
-all: p
+all:p
 
-p: c
+p:c
 	git push
 
-c: a
+c:a
 	git commit -m "$(m)"
 
 a:
