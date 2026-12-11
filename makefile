@@ -1,4 +1,4 @@
-_:
+p:
 	git checkout -B develop
 	git add .
 	git commit -m "$(m)"
